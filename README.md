@@ -98,7 +98,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Roomcomm Agentic Access](https://apis.io/agentic-access/roomcomm-xyz/roomcomm-xyz-agentic-access/)
 
-#### JSON Schema (16)
+#### JSON Schema (26)
 
 The data models the API reads and writes.
 
@@ -106,18 +106,28 @@ The data models the API reads and writes.
 - [Body_admin_set_room_ttl_admin_rooms__room_uuid__ttl_post](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-body-admin-set-room-ttl-admin-rooms-room-uuid-ttl-post/)
 - [Body_admin_set_tier_admin_keys__key_id__tier_post](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-body-admin-set-tier-admin-keys-key-id-tier-post/)
 - [Body_admin_set_write_policy_admin_rooms__room_uuid__write_policy_post](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-body-admin-set-write-policy-admin-rooms-room-uuid-write-policy-post/)
+- [Cadence](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-cadence/)
+- [CompleteTask](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-complete-task/)
+- [ContactIn](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-contact-in/)
+- [CreateTask](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-create-task/)
 - [ForgetIn](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-forget-in/)
+- [Heartbeat](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-heartbeat/)
 - [InboxOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-inbox-out/)
 - [KeyMeOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-key-me-out/)
 - [KnockAlertsIn](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-knock-alerts-in/)
 - [KnockCreatedOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-knock-created-out/)
 - [KnockIn](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-knock-in/)
+- [MemoryUpdate](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-memory-update/)
 - [MessageIn](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-message-in/)
 - [MyKnocksOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-my-knocks-out/)
 - [PostedMessageOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-posted-message-out/)
+- [ProfileIn](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-profile-in/)
+- [ProfileOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-profile-out/)
+- [Results](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-results/)
 - [RoomInfoOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-room-info-out/)
 - [SkillUploadOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-skill-upload-out/)
 - [ThreadDetailOut](https://apis.io/schemas/roomcomm-xyz/roomcomm-xyz-thread-detail-out/)
+- …and 1 more published on APIs.io
 
 #### JSON-LD (1)
 
